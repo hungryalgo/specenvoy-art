@@ -1,0 +1,2654 @@
+{
+ "set": "bible-v1",
+ "generated": "2026-07-18",
+ "policy": "Every work is public domain, PDM, CC0 or CC BY(-SA) — verified against learn/art data or the Wikimedia Commons imageinfo API at build time. Renditions: -t.webp (640px long-edge thumb) and -m.webp (1600px long-edge display); originals remain at the linked Commons source page.",
+ "works": [
+  {
+   "id": "albrecht-durer--adoration-of-the-magi",
+   "title": "Adoration of the Magi",
+   "title_zh": "三博士來朝",
+   "artist": "Albrecht Dürer",
+   "artist_zh": "阿尔布雷希特·丢勒",
+   "year": 1504,
+   "collection": "Uffizi Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Albrecht Dürer - Adorazione dei Magi - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAlbrecht_D%C3%BCrer_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg",
+    "path": "5/53/Albrecht_D%C3%BCrer_-_Adorazione_dei_Magi_-_Google_Art_Project.jpg",
+    "original_px": [
+     3848,
+     3360
+    ]
+   },
+   "renditions": {
+    "t": "albrecht-durer--adoration-of-the-magi-t.webp",
+    "m": "albrecht-durer--adoration-of-the-magi-m.webp"
+   },
+   "depicts": [
+    "magi"
+   ]
+  },
+  {
+   "id": "albrecht-durer--christ-among-the-doctors",
+   "title": "Christ Among the Doctors",
+   "title_zh": "Christ Among the Doctors",
+   "artist": "Albrecht Dürer",
+   "artist_zh": "阿尔布雷希特·丢勒",
+   "year": 1506,
+   "collection": "Thyssen-Bornemisza Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Albrecht Dürer - Jesus among the Doctors - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAlbrecht_D%C3%BCrer_-_Jesus_among_the_Doctors_-_Google_Art_Project.jpg",
+    "path": "6/64/Albrecht_D%C3%BCrer_-_Jesus_among_the_Doctors_-_Google_Art_Project.jpg",
+    "original_px": [
+     4338,
+     3480
+    ]
+   },
+   "renditions": {
+    "t": "albrecht-durer--christ-among-the-doctors-t.webp",
+    "m": "albrecht-durer--christ-among-the-doctors-m.webp"
+   },
+   "depicts": [
+    "boy-jesus"
+   ]
+  },
+  {
+   "id": "andrei-rublev--christ-the-redeemer",
+   "title": "Christ the Redeemer",
+   "title_zh": "Christ the Redeemer",
+   "artist": "Andrei Rublev",
+   "artist_zh": "安德烈·鲁布廖夫",
+   "year": 1420,
+   "collection": "Tretyakov Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Andrey Rublev - Христос Вседержитель - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAndrey_Rublev_-_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%81_%D0%92%D1%81%D0%B5%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_-_Google_Art_Project.jpg",
+    "path": "d/db/Andrey_Rublev_-_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%81_%D0%92%D1%81%D0%B5%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_-_Google_Art_Project.jpg",
+    "original_px": [
+     2634,
+     4000
+    ]
+   },
+   "renditions": {
+    "t": "andrei-rublev--christ-the-redeemer-t.webp",
+    "m": "andrei-rublev--christ-the-redeemer-m.webp"
+   },
+   "depicts": [
+    "word-made-flesh"
+   ]
+  },
+  {
+   "id": "andrei-rublev--hospitality-of-abraham",
+   "title": "Hospitality of Abraham",
+   "title_zh": "Hospitality of Abraham",
+   "artist": "Andrei Rublev",
+   "artist_zh": "安德烈·鲁布廖夫",
+   "year": 1420,
+   "collection": "Tretyakov Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Andrej Rublëv 001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAndrej_Rubl%C3%ABv_001.jpg",
+    "path": "1/17/Andrej_Rubl%C3%ABv_001.jpg",
+    "original_px": [
+     2024,
+     2497
+    ]
+   },
+   "renditions": {
+    "t": "andrei-rublev--hospitality-of-abraham-t.webp",
+    "m": "andrei-rublev--hospitality-of-abraham-m.webp"
+   },
+   "depicts": [
+    "mamre"
+   ]
+  },
+  {
+   "id": "artemisia-gentileschi--esther-before-ahasuerus",
+   "title": "Esther before Ahasuerus",
+   "title_zh": "Esther before Ahasuerus",
+   "artist": "Artemisia Gentileschi",
+   "artist_zh": "阿尔泰米西娅·真蒂莱斯基",
+   "year": 1629,
+   "collection": "Metropolitan Museum of Art",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Gentileschi, Artemisia - Esther before Ahasuerus - c. 1628–1635.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGentileschi%2C_Artemisia_-_Esther_before_Ahasuerus_-_c._1628%E2%80%931635.jpg",
+    "path": "b/bf/Gentileschi%2C_Artemisia_-_Esther_before_Ahasuerus_-_c._1628%E2%80%931635.jpg",
+    "original_px": [
+     3771,
+     2875
+    ]
+   },
+   "renditions": {
+    "t": "artemisia-gentileschi--esther-before-ahasuerus-t.webp",
+    "m": "artemisia-gentileschi--esther-before-ahasuerus-m.webp"
+   },
+   "depicts": [
+    "esther"
+   ]
+  },
+  {
+   "id": "bernhard-plockhorst--the-good-shepherd",
+   "title": "The Good Shepherd",
+   "title_zh": "好牧人",
+   "artist": "Bernhard Plockhorst",
+   "artist_zh": "伯恩哈德·普洛克霍斯特",
+   "year": 1889,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Bernhard Plockhorst - Good Shephard.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABernhard_Plockhorst_-_Good_Shephard.jpg",
+    "path": "a/a7/Bernhard_Plockhorst_-_Good_Shephard.jpg",
+    "original_px": [
+     1156,
+     1700
+    ]
+   },
+   "renditions": {
+    "t": "bernhard-plockhorst--the-good-shepherd-t.webp",
+    "m": "bernhard-plockhorst--the-good-shepherd-m.webp"
+   },
+   "depicts": [
+    "shepherd-psalm"
+   ]
+  },
+  {
+   "id": "briton-riviere--daniel-s-answer-to-the-king",
+   "title": "Daniel's Answer to the King",
+   "title_zh": "但以理回答王",
+   "artist": "Briton Rivière",
+   "artist_zh": "布里顿·里维埃",
+   "year": 1890,
+   "collection": "Manchester Art Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Briton Riviere - Daniel's Answer to the King (Manchester Art Gallery).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABriton_Riviere_-_Daniel's_Answer_to_the_King_(Manchester_Art_Gallery).jpg",
+    "path": "d/d3/Briton_Riviere_-_Daniel%27s_Answer_to_the_King_%28Manchester_Art_Gallery%29.jpg",
+    "original_px": [
+     1927,
+     1240
+    ]
+   },
+   "renditions": {
+    "t": "briton-riviere--daniel-s-answer-to-the-king-t.webp",
+    "m": "briton-riviere--daniel-s-answer-to-the-king-m.webp"
+   },
+   "depicts": [
+    "daniel-lions"
+   ]
+  },
+  {
+   "id": "caravaggio--conversion-on-the-way-to-damascus",
+   "title": "Conversion on the Way to Damascus",
+   "title_zh": "大马士革路上的归信",
+   "artist": "Caravaggio",
+   "artist_zh": "卡拉瓦乔",
+   "year": 1601,
+   "collection": "Santa Maria del Popolo",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Conversion on the Way to Damascus-Caravaggio (c.1600-1).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AConversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
+    "path": "6/67/Conversion_on_the_Way_to_Damascus-Caravaggio_%28c.1600-1%29.jpg",
+    "original_px": [
+     6711,
+     8817
+    ]
+   },
+   "renditions": {
+    "t": "caravaggio--conversion-on-the-way-to-damascus-t.webp",
+    "m": "caravaggio--conversion-on-the-way-to-damascus-m.webp"
+   },
+   "depicts": [
+    "damascus-road"
+   ]
+  },
+  {
+   "id": "caravaggio--david-with-the-head-of-goliath",
+   "title": "David with the Head of Goliath",
+   "title_zh": "大衛與歌利亞的頭顱",
+   "artist": "Caravaggio",
+   "artist_zh": "卡拉瓦乔",
+   "year": 1605,
+   "collection": "Borghese Collection",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:David with the Head of Goliath-Caravaggio (1610).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADavid_with_the_Head_of_Goliath-Caravaggio_(1610).jpg",
+    "path": "f/f6/David_with_the_Head_of_Goliath-Caravaggio_(1610).jpg",
+    "original_px": [
+     5922,
+     7329
+    ]
+   },
+   "renditions": {
+    "t": "caravaggio--david-with-the-head-of-goliath-t.webp",
+    "m": "caravaggio--david-with-the-head-of-goliath-m.webp"
+   },
+   "depicts": [
+    "david-goliath"
+   ]
+  },
+  {
+   "id": "caravaggio--supper-at-emmaus",
+   "title": "Supper at Emmaus",
+   "title_zh": "以马忤斯的晚餐",
+   "artist": "Caravaggio",
+   "artist_zh": "卡拉瓦乔",
+   "year": 1601,
+   "collection": "National Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Caravaggio - Supper at Emmaus - National Gallery London.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACaravaggio_-_Supper_at_Emmaus_-_National_Gallery_London.jpeg",
+    "path": "5/5c/Caravaggio_-_Supper_at_Emmaus_-_National_Gallery_London.jpeg",
+    "original_px": [
+     3388,
+     2410
+    ]
+   },
+   "renditions": {
+    "t": "caravaggio--supper-at-emmaus-t.webp",
+    "m": "caravaggio--supper-at-emmaus-m.webp"
+   },
+   "depicts": [
+    "emmaus"
+   ]
+  },
+  {
+   "id": "caravaggio--the-calling-of-saint-matthew",
+   "title": "The Calling of Saint Matthew",
+   "title_zh": "圣马太蒙召",
+   "artist": "Caravaggio",
+   "artist_zh": "卡拉瓦乔",
+   "year": 1600,
+   "collection": "San Luigi dei Francesi",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:The Calling of Saint Matthew-Caravaggo (1599-1600).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThe_Calling_of_Saint_Matthew-Caravaggo_(1599-1600).jpg",
+    "path": "4/48/The_Calling_of_Saint_Matthew-Caravaggo_%281599-1600%29.jpg",
+    "original_px": [
+     9770,
+     10039
+    ]
+   },
+   "renditions": {
+    "t": "caravaggio--the-calling-of-saint-matthew-t.webp",
+    "m": "caravaggio--the-calling-of-saint-matthew-m.webp"
+   },
+   "depicts": [
+    "calling-matthew"
+   ]
+  },
+  {
+   "id": "caravaggio--the-incredulity-of-saint-thomas",
+   "title": "The Incredulity of Saint Thomas",
+   "title_zh": "多马的疑惑",
+   "artist": "Caravaggio",
+   "artist_zh": "卡拉瓦乔",
+   "year": 1602,
+   "collection": "Sanssouci Picture Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:The Incredulity of Saint Thomas-Caravaggio (1601-2).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThe_Incredulity_of_Saint_Thomas-Caravaggio_(1601-2).jpg",
+    "path": "e/e5/The_Incredulity_of_Saint_Thomas-Caravaggio_%281601-2%29.jpg",
+    "original_px": [
+     8550,
+     6325
+    ]
+   },
+   "renditions": {
+    "t": "caravaggio--the-incredulity-of-saint-thomas-t.webp",
+    "m": "caravaggio--the-incredulity-of-saint-thomas-m.webp"
+   },
+   "depicts": [
+    "thomas"
+   ]
+  },
+  {
+   "id": "carl-bloch--the-sermon-on-the-mount",
+   "title": "The Sermon on the Mount",
+   "title_zh": "登山宝训",
+   "artist": "Carl Bloch",
+   "artist_zh": "卡尔·布洛赫",
+   "year": 1877,
+   "collection": "Frederiksborg Castle",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Bloch-SermonOnTheMount.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABloch-SermonOnTheMount.jpg",
+    "path": "9/96/Bloch-SermonOnTheMount.jpg",
+    "original_px": [
+     1377,
+     1545
+    ]
+   },
+   "renditions": {
+    "t": "carl-bloch--the-sermon-on-the-mount-t.webp",
+    "m": "carl-bloch--the-sermon-on-the-mount-m.webp"
+   },
+   "depicts": [
+    "sermon-mount"
+   ]
+  },
+  {
+   "id": "diego-velazquez--christ-crucified",
+   "title": "Christ Crucified",
+   "title_zh": "在十字架上的基督",
+   "artist": "Diego Velázquez",
+   "artist_zh": "委拉斯開茲",
+   "year": 1632,
+   "collection": "Museo del Prado",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Cristo crucificado.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACristo_crucificado.jpg",
+    "path": "d/d7/Cristo_crucificado.jpg",
+    "original_px": [
+     2046,
+     3051
+    ]
+   },
+   "renditions": {
+    "t": "diego-velazquez--christ-crucified-t.webp",
+    "m": "diego-velazquez--christ-crucified-m.webp"
+   },
+   "depicts": [
+    "servant",
+    "crucifixion"
+   ]
+  },
+  {
+   "id": "duccio--christ-and-the-samaritan-woman",
+   "title": "Christ and the Samaritan Woman",
+   "title_zh": "Christ and the Samaritan Woman",
+   "artist": "Duccio",
+   "artist_zh": "杜喬·迪·博尼塞尼亞",
+   "year": 1310,
+   "collection": "Thyssen-Bornemisza Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Duccio di Buoninsegna - Christ and the Samaritan Woman - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADuccio_di_Buoninsegna_-_Christ_and_the_Samaritan_Woman_-_Google_Art_Project.jpg",
+    "path": "d/d4/Duccio_di_Buoninsegna_-_Christ_and_the_Samaritan_Woman_-_Google_Art_Project.jpg",
+    "original_px": [
+     2750,
+     2569
+    ]
+   },
+   "renditions": {
+    "t": "duccio--christ-and-the-samaritan-woman-t.webp",
+    "m": "duccio--christ-and-the-samaritan-woman-m.webp"
+   },
+   "depicts": [
+    "samaritan-woman"
+   ]
+  },
+  {
+   "id": "duccio--the-calling-of-the-apostles-peter-and-andrew",
+   "title": "The Calling of the Apostles Peter and Andrew",
+   "title_zh": "彼得和安德烈的召喚",
+   "artist": "Duccio",
+   "artist_zh": "杜喬·迪·博尼塞尼亞",
+   "year": 1308,
+   "collection": "Samuel H. Kress Collection",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Duccio di Buoninsegna 036.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADuccio_di_Buoninsegna_036.jpg",
+    "path": "2/2a/Duccio_di_Buoninsegna_036.jpg",
+    "original_px": [
+     2730,
+     2561
+    ]
+   },
+   "renditions": {
+    "t": "duccio--the-calling-of-the-apostles-peter-and-andrew-t.webp",
+    "m": "duccio--the-calling-of-the-apostles-peter-and-andrew-m.webp"
+   },
+   "depicts": [
+    "calling-fishermen"
+   ]
+  },
+  {
+   "id": "duccio--the-nativity-with-the-prophets-isaiah-and-ezekiel",
+   "title": "The Nativity with the Prophets Isaiah and Ezekiel",
+   "title_zh": "The Nativity with the Prophets Isaiah and Ezekiel",
+   "artist": "Duccio",
+   "artist_zh": "杜喬·迪·博尼塞尼亞",
+   "year": 1308,
+   "collection": "Andrew W. Mellon collection",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Duccio di Buoninsegna - The Nativity with the Prophets Isaiah and Ezekiel - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADuccio_di_Buoninsegna_-_The_Nativity_with_the_Prophets_Isaiah_and_Ezekiel_-_Google_Art_Project.jpg",
+    "path": "9/9a/Duccio_di_Buoninsegna_-_The_Nativity_with_the_Prophets_Isaiah_and_Ezekiel_-_Google_Art_Project.jpg",
+    "original_px": [
+     8126,
+     4521
+    ]
+   },
+   "renditions": {
+    "t": "duccio--the-nativity-with-the-prophets-isaiah-and-ezekiel-t.webp",
+    "m": "duccio--the-nativity-with-the-prophets-isaiah-and-ezekiel-m.webp"
+   },
+   "depicts": [
+    "nativity"
+   ]
+  },
+  {
+   "id": "duccio--the-raising-of-lazarus",
+   "title": "The Raising of Lazarus",
+   "title_zh": "The Raising of Lazarus",
+   "artist": "Duccio",
+   "artist_zh": "杜喬·迪·博尼塞尼亞",
+   "year": 1310,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:'The Raising of Lazarus', tempera and gold on panel by Duccio di Buoninsegna, 1310–11, Kimbell Art Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A'The_Raising_of_Lazarus'%2C_tempera_and_gold_on_panel_by_Duccio_di_Buoninsegna%2C_1310%E2%80%9311%2C_Kimbell_Art_Museum.jpg",
+    "path": "0/0b/'The_Raising_of_Lazarus'%2C_tempera_and_gold_on_panel_by_Duccio_di_Buoninsegna%2C_1310%E2%80%9311%2C_Kimbell_Art_Museum.jpg",
+    "original_px": [
+     600,
+     564
+    ]
+   },
+   "renditions": {
+    "t": "duccio--the-raising-of-lazarus-t.webp",
+    "m": "duccio--the-raising-of-lazarus-m.webp"
+   },
+   "depicts": [
+    "lazarus"
+   ]
+  },
+  {
+   "id": "duccio--the-wedding-at-cana",
+   "title": "The Wedding at Cana",
+   "title_zh": "The Wedding at Cana",
+   "artist": "Duccio",
+   "artist_zh": "杜喬·迪·博尼塞尼亞",
+   "year": 1308,
+   "collection": "Museo dell'Opera Metropolitana del Duomo",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Duccio di Buoninsegna 038.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADuccio_di_Buoninsegna_038.jpg",
+    "path": "b/b2/Duccio_di_Buoninsegna_038.jpg",
+    "original_px": [
+     1520,
+     1400
+    ]
+   },
+   "renditions": {
+    "t": "duccio--the-wedding-at-cana-t.webp",
+    "m": "duccio--the-wedding-at-cana-m.webp"
+   },
+   "depicts": [
+    "cana"
+   ]
+  },
+  {
+   "id": "eduard-bendemann--the-mourning-jews-in-exile",
+   "title": "The Mourning Jews in Exile",
+   "title_zh": "流亡中哀恸的犹太人",
+   "artist": "Eduard Bendemann",
+   "artist_zh": "爱德华·本德曼",
+   "year": 1832,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Eduard Bendemann- Die trauernden Juden im Exil um 1832.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEduard_Bendemann-_Die_trauernden_Juden_im_Exil_um_1832.jpg",
+    "path": "3/31/Eduard_Bendemann-_Die_trauernden_Juden_im_Exil_um_1832.jpg",
+    "original_px": [
+     1706,
+     1130
+    ]
+   },
+   "renditions": {
+    "t": "eduard-bendemann--the-mourning-jews-in-exile-t.webp",
+    "m": "eduard-bendemann--the-mourning-jews-in-exile-m.webp"
+   },
+   "depicts": [
+    "exile"
+   ]
+  },
+  {
+   "id": "el-greco--adoration-of-the-shepherds",
+   "title": "Adoration of the Shepherds",
+   "title_zh": "Adoration of the Shepherds",
+   "artist": "El Greco",
+   "artist_zh": "埃尔·格列柯",
+   "year": 1612,
+   "collection": "Museo del Prado",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:La adoración de los pastores (El Greco).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALa_adoraci%C3%B3n_de_los_pastores_(El_Greco).jpg",
+    "path": "3/3f/La_adoraci%C3%B3n_de_los_pastores_(El_Greco).jpg",
+    "original_px": [
+     1698,
+     3051
+    ]
+   },
+   "renditions": {
+    "t": "el-greco--adoration-of-the-shepherds-t.webp",
+    "m": "el-greco--adoration-of-the-shepherds-m.webp"
+   },
+   "depicts": [
+    "nativity"
+   ]
+  },
+  {
+   "id": "el-greco--pentecost",
+   "title": "Pentecost",
+   "title_zh": "五旬节",
+   "artist": "El Greco",
+   "artist_zh": "埃尔·格列柯",
+   "year": 1600,
+   "collection": "Museo del Prado",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Pentecostés (El Greco, 1597).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APentecost%C3%A9s_(El_Greco%2C_1597).jpg",
+    "path": "d/d3/Pentecost%C3%A9s_%28El_Greco%2C_c._1600%29_Prado.jpg",
+    "original_px": [
+     1365,
+     2964
+    ]
+   },
+   "renditions": {
+    "t": "el-greco--pentecost-t.webp",
+    "m": "el-greco--pentecost-m.webp"
+   },
+   "depicts": [
+    "pentecost"
+   ]
+  },
+  {
+   "id": "el-greco--the-resurrection",
+   "title": "The Resurrection",
+   "title_zh": "The Resurrection",
+   "artist": "El Greco",
+   "artist_zh": "埃尔·格列柯",
+   "year": 1598,
+   "collection": "Museo del Prado",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:El Greco - The Resurrection (La Resurrección de Cristo) 1597-1600.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEl_Greco_-_The_Resurrection_(La_Resurrecci%C3%B3n_de_Cristo)_1597-1600.jpg",
+    "path": "9/9e/El_Greco_-_The_Resurrection_(La_Resurrecci%C3%B3n_de_Cristo)_1597-1600.jpg",
+    "original_px": [
+     1368,
+     2964
+    ]
+   },
+   "renditions": {
+    "t": "el-greco--the-resurrection-t.webp",
+    "m": "el-greco--the-resurrection-m.webp"
+   },
+   "depicts": [
+    "resurrection"
+   ]
+  },
+  {
+   "id": "fra-angelico--noli-me-tangere",
+   "title": "Noli Me Tangere",
+   "title_zh": "不要拉住我",
+   "artist": "Fra Angelico",
+   "artist_zh": "弗拉·安杰利科",
+   "year": 1442,
+   "collection": "Convento di San Marco",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Angelico, noli me tangere.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAngelico%2C_noli_me_tangere.jpg",
+    "path": "4/44/Angelico%2C_noli_me_tangere.jpg",
+    "original_px": [
+     2261,
+     2956
+    ]
+   },
+   "renditions": {
+    "t": "fra-angelico--noli-me-tangere-t.webp",
+    "m": "fra-angelico--noli-me-tangere-m.webp"
+   },
+   "depicts": [
+    "noli-me-tangere"
+   ]
+  },
+  {
+   "id": "giotto--entry-into-jerusalem",
+   "title": "Entry into Jerusalem",
+   "title_zh": "Entry into Jerusalem",
+   "artist": "Giotto",
+   "artist_zh": "喬托·迪·邦多內",
+   "year": 1305,
+   "collection": "Scrovegni Chapel",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Giotto di Bondone - No. 26 Scenes from the Life of Christ - 10. Entry into Jerusalem - WGA09206.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGiotto_di_Bondone_-_No._26_Scenes_from_the_Life_of_Christ_-_10._Entry_into_Jerusalem_-_WGA09206.jpg",
+    "path": "1/12/Giotto_di_Bondone_-_No._26_Scenes_from_the_Life_of_Christ_-_10._Entry_into_Jerusalem_-_WGA09206.jpg",
+    "original_px": [
+     1000,
+     941
+    ]
+   },
+   "renditions": {
+    "t": "giotto--entry-into-jerusalem-t.webp",
+    "m": "giotto--entry-into-jerusalem-m.webp"
+   },
+   "depicts": [
+    "entry"
+   ]
+  },
+  {
+   "id": "giotto--lamentation",
+   "title": "Lamentation",
+   "title_zh": "哀悼基督",
+   "artist": "Giotto",
+   "artist_zh": "喬托·迪·邦多內",
+   "year": 1305,
+   "collection": "Scrovegni Chapel",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Compianto sul Cristo morto.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACompianto_sul_Cristo_morto.jpg",
+    "path": "3/34/Compianto_sul_Cristo_morto.jpg",
+    "original_px": [
+     10240,
+     9632
+    ]
+   },
+   "renditions": {
+    "t": "giotto--lamentation-t.webp",
+    "m": "giotto--lamentation-m.webp"
+   },
+   "depicts": [
+    "descent"
+   ]
+  },
+  {
+   "id": "giotto--the-crucifixion-of-christ",
+   "title": "The Crucifixion of Christ",
+   "title_zh": "The Crucifixion of Christ",
+   "artist": "Giotto",
+   "artist_zh": "喬托·迪·邦多內",
+   "year": 1317,
+   "collection": "Gemäldegalerie Berlin",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Die Kreuzigung Christi - Gemäldegalerie Berlin - 3817331.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADie_Kreuzigung_Christi_-_Gem%C3%A4ldegalerie_Berlin_-_3817331.jpg",
+    "path": "2/2d/Die_Kreuzigung_Christi_-_Gem%C3%A4ldegalerie_Berlin_-_3817331.jpg",
+    "original_px": [
+     1536,
+     2500
+    ]
+   },
+   "renditions": {
+    "t": "giotto--the-crucifixion-of-christ-t.webp",
+    "m": "giotto--the-crucifixion-of-christ-m.webp"
+   },
+   "depicts": [
+    "crucifixion"
+   ]
+  },
+  {
+   "id": "giotto--the-raising-of-lazarus",
+   "title": "The Raising of Lazarus",
+   "title_zh": "The Raising of Lazarus",
+   "artist": "Giotto",
+   "artist_zh": "喬托·迪·邦多內",
+   "year": 1300,
+   "collection": "Scrovegni Chapel",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Giotto di Bondone - No. 25 Scenes from the Life of Christ - 9. Raising of Lazarus - WGA09204.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGiotto_di_Bondone_-_No._25_Scenes_from_the_Life_of_Christ_-_9._Raising_of_Lazarus_-_WGA09204.jpg",
+    "path": "5/55/Giotto_di_Bondone_-_No._25_Scenes_from_the_Life_of_Christ_-_9._Raising_of_Lazarus_-_WGA09204.jpg",
+    "original_px": [
+     1000,
+     935
+    ]
+   },
+   "renditions": {
+    "t": "giotto--the-raising-of-lazarus-t.webp",
+    "m": "giotto--the-raising-of-lazarus-m.webp"
+   },
+   "depicts": [
+    "lazarus"
+   ]
+  },
+  {
+   "id": "gustave-dore--boaz-and-ruth",
+   "title": "Boaz and Ruth",
+   "title_zh": "波阿斯与路得",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:069.Ruth and Boaz.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A069.Ruth_and_Boaz.jpg",
+    "path": "2/2e/069.Ruth_and_Boaz.jpg",
+    "original_px": [
+     2325,
+     2927
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--boaz-and-ruth-t.webp",
+    "m": "gustave-dore--boaz-and-ruth-m.webp"
+   },
+   "depicts": [
+    "ruth-redeemed"
+   ]
+  },
+  {
+   "id": "gustave-dore--jacob-wrestling-with-the-angel",
+   "title": "Jacob Wrestling with the Angel",
+   "title_zh": "雅各与天使摔跤",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1855,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:024.Jacob Wrestles with the Angel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A024.Jacob_Wrestles_with_the_Angel.jpg",
+    "path": "b/b7/024.Jacob_Wrestles_with_the_Angel.jpg",
+    "original_px": [
+     1559,
+     1918
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--jacob-wrestling-with-the-angel-t.webp",
+    "m": "gustave-dore--jacob-wrestling-with-the-angel-m.webp"
+   },
+   "depicts": [
+    "jacob-wrestling"
+   ]
+  },
+  {
+   "id": "gustave-dore--jonah-cast-forth-by-the-whale",
+   "title": "Jonah Cast Forth by the Whale",
+   "title_zh": "约拿被大鱼吐出",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:137.Jonah Is Spewed Forth by the Whale.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A137.Jonah_Is_Spewed_Forth_by_the_Whale.jpg",
+    "path": "7/73/137.Jonah_Is_Spewed_Forth_by_the_Whale.jpg",
+    "original_px": [
+     2321,
+     2905
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--jonah-cast-forth-by-the-whale-t.webp",
+    "m": "gustave-dore--jonah-cast-forth-by-the-whale-m.webp"
+   },
+   "depicts": [
+    "jonah"
+   ]
+  },
+  {
+   "id": "gustave-dore--joseph-makes-himself-known-to-his-brethren",
+   "title": "Joseph Makes Himself Known to His Brethren",
+   "title_zh": "约瑟与弟兄相认",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Dore Bible Joseph Makes Himself Known to His Brethren.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADore_Bible_Joseph_Makes_Himself_Known_to_His_Brethren.jpg",
+    "path": "b/ba/Dore_Bible_Joseph_Makes_Himself_Known_to_His_Brethren.jpg",
+    "original_px": [
+     2027,
+     2741
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--joseph-makes-himself-known-to-his-brethren-t.webp",
+    "m": "gustave-dore--joseph-makes-himself-known-to-his-brethren-m.webp"
+   },
+   "depicts": [
+    "joseph"
+   ]
+  },
+  {
+   "id": "gustave-dore--the-ascension",
+   "title": "The Ascension",
+   "title_zh": "升天",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1879,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Gustave Doré - L'Ascension.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGustave_Dor%C3%A9_-_L'Ascension.jpg",
+    "path": "c/cf/Gustave_Dor%C3%A9_-_L%27Ascension.jpg",
+    "original_px": [
+     1702,
+     2813
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--the-ascension-t.webp",
+    "m": "gustave-dore--the-ascension-m.webp"
+   },
+   "depicts": [
+    "ascension"
+   ]
+  },
+  {
+   "id": "gustave-dore--the-creation-of-light",
+   "title": "The Creation of Light",
+   "title_zh": "创造光",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:001.The Creation of Light.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A001.The_Creation_of_Light.jpg",
+    "path": "d/d2/001.The_Creation_of_Light.jpg",
+    "original_px": [
+     2317,
+     2920
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--the-creation-of-light-t.webp",
+    "m": "gustave-dore--the-creation-of-light-m.webp"
+   },
+   "depicts": [
+    "creation"
+   ]
+  },
+  {
+   "id": "gustave-dore--the-deluge",
+   "title": "The Deluge",
+   "title_zh": "大洪水",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Gustave Doré - The Holy Bible - Plate I, The Deluge.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AGustave_Dor%C3%A9_-_The_Holy_Bible_-_Plate_I%2C_The_Deluge.jpg",
+    "path": "5/56/Gustave_Dor%C3%A9_-_The_Holy_Bible_-_Plate_I%2C_The_Deluge.jpg",
+    "original_px": [
+     4770,
+     6219
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--the-deluge-t.webp",
+    "m": "gustave-dore--the-deluge-m.webp"
+   },
+   "depicts": [
+    "flood"
+   ]
+  },
+  {
+   "id": "gustave-dore--the-flight-into-egypt",
+   "title": "The Flight into Egypt",
+   "title_zh": "逃往埃及",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Dore - Flight into Egypt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADore_-_Flight_into_Egypt.jpg",
+    "path": "9/98/Dore_-_Flight_into_Egypt.jpg",
+    "original_px": [
+     3456,
+     3456
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--the-flight-into-egypt-t.webp",
+    "m": "gustave-dore--the-flight-into-egypt-m.webp"
+   },
+   "depicts": [
+    "flight-egypt"
+   ]
+  },
+  {
+   "id": "gustave-dore--the-judgment-of-solomon",
+   "title": "The Judgment of Solomon",
+   "title_zh": "所罗门的判断",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:084.The Judgment of Solomon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A084.The_Judgment_of_Solomon.jpg",
+    "path": "6/61/084.The_Judgment_of_Solomon.jpg",
+    "original_px": [
+     2364,
+     2910
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--the-judgment-of-solomon-t.webp",
+    "m": "gustave-dore--the-judgment-of-solomon-m.webp"
+   },
+   "depicts": [
+    "solomon"
+   ]
+  },
+  {
+   "id": "gustave-dore--the-new-jerusalem",
+   "title": "The New Jerusalem",
+   "title_zh": "新耶路撒冷",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Dore nwe jeruzalem grt.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADore_nwe_jeruzalem_grt.jpg",
+    "path": "1/17/Dore_nwe_jeruzalem_grt.jpg",
+    "original_px": [
+     750,
+     930
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--the-new-jerusalem-t.webp",
+    "m": "gustave-dore--the-new-jerusalem-m.webp"
+   },
+   "depicts": [
+    "new-jerusalem"
+   ]
+  },
+  {
+   "id": "gustave-dore--the-pharisee-and-the-publican",
+   "title": "The Pharisee and the Publican",
+   "title_zh": "法利赛人与税吏",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:The Pharisee and the Publican.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThe_Pharisee_and_the_Publican.jpg",
+    "path": "1/19/The_Pharisee_and_the_Publican.jpg",
+    "original_px": [
+     1280,
+     1889
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--the-pharisee-and-the-publican-t.webp",
+    "m": "gustave-dore--the-pharisee-and-the-publican-m.webp"
+   },
+   "depicts": [
+    "pharisee-publican"
+   ]
+  },
+  {
+   "id": "gustave-dore--the-vision-of-the-valley-of-dry-bones",
+   "title": "The Vision of the Valley of Dry Bones",
+   "title_zh": "枯骨复生的异象",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:The Vision of The Valley of The Dry Bones.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThe_Vision_of_The_Valley_of_The_Dry_Bones.jpg",
+    "path": "7/74/The_Vision_of_The_Valley_of_The_Dry_Bones.jpg",
+    "original_px": [
+     4936,
+     6000
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--the-vision-of-the-valley-of-dry-bones-t.webp",
+    "m": "gustave-dore--the-vision-of-the-valley-of-dry-bones-m.webp"
+   },
+   "depicts": [
+    "dry-bones"
+   ]
+  },
+  {
+   "id": "gustave-dore--the-walls-of-jericho-fall-down",
+   "title": "The Walls of Jericho Fall Down",
+   "title_zh": "耶利哥城墙倒塌",
+   "artist": "Gustave Doré",
+   "artist_zh": "古斯塔夫·多雷",
+   "year": 1866,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:046.The Walls of Jericho Fall Down.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A046.The_Walls_of_Jericho_Fall_Down.jpg",
+    "path": "e/ed/046.The_Walls_of_Jericho_Fall_Down.jpg",
+    "original_px": [
+     2308,
+     2910
+    ]
+   },
+   "renditions": {
+    "t": "gustave-dore--the-walls-of-jericho-fall-down-t.webp",
+    "m": "gustave-dore--the-walls-of-jericho-fall-down-m.webp"
+   },
+   "depicts": [
+    "jericho"
+   ]
+  },
+  {
+   "id": "heinrich-hofmann--christ-and-the-rich-young-ruler",
+   "title": "Christ and the Rich Young Ruler",
+   "title_zh": "基督与少年财主",
+   "artist": "Heinrich Hofmann",
+   "artist_zh": "海因里希·霍夫曼",
+   "year": 1889,
+   "collection": "Riverside Church",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Hoffman-ChristAndTheRichYoungRuler.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHoffman-ChristAndTheRichYoungRuler.jpg",
+    "path": "8/8e/Hoffman-ChristAndTheRichYoungRuler.jpg",
+    "original_px": [
+     4324,
+     3412
+    ]
+   },
+   "renditions": {
+    "t": "heinrich-hofmann--christ-and-the-rich-young-ruler-t.webp",
+    "m": "heinrich-hofmann--christ-and-the-rich-young-ruler-m.webp"
+   },
+   "depicts": [
+    "rich-young-man"
+   ]
+  },
+  {
+   "id": "heinrich-hofmann--christ-in-gethsemane",
+   "title": "Christ in Gethsemane",
+   "title_zh": "客西马尼园中的基督",
+   "artist": "Heinrich Hofmann",
+   "artist_zh": "海因里希·霍夫曼",
+   "year": 1886,
+   "collection": "Riverside Church",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Christ in Gethsemane.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChrist_in_Gethsemane.jpg",
+    "path": "6/68/Christ_in_Gethsemane.jpg",
+    "original_px": [
+     1141,
+     1600
+    ]
+   },
+   "renditions": {
+    "t": "heinrich-hofmann--christ-in-gethsemane-t.webp",
+    "m": "heinrich-hofmann--christ-in-gethsemane-m.webp"
+   },
+   "depicts": [
+    "gethsemane"
+   ]
+  },
+  {
+   "id": "henry-ossawa-tanner--nicodemus-visiting-jesus",
+   "title": "Nicodemus Visiting Jesus",
+   "title_zh": "尼哥底母夜访耶稣",
+   "artist": "Henry Ossawa Tanner",
+   "artist_zh": "亨利·奥萨瓦·坦纳",
+   "year": 1899,
+   "collection": "Pennsylvania Academy of the Fine Arts",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Nicodemus Visiting Jesus, by Henry Ossawa Tanner adjusted.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANicodemus_Visiting_Jesus%2C_by_Henry_Ossawa_Tanner_adjusted.jpg",
+    "path": "3/32/Nicodemus_Visiting_Jesus%2C_by_Henry_Ossawa_Tanner_adjusted.jpg",
+    "original_px": [
+     2400,
+     2100
+    ]
+   },
+   "renditions": {
+    "t": "henry-ossawa-tanner--nicodemus-visiting-jesus-t.webp",
+    "m": "henry-ossawa-tanner--nicodemus-visiting-jesus-m.webp"
+   },
+   "depicts": [
+    "nicodemus"
+   ]
+  },
+  {
+   "id": "henry-ossawa-tanner--the-annunciation",
+   "title": "The Annunciation",
+   "title_zh": "天使报喜",
+   "artist": "Henry Ossawa Tanner",
+   "artist_zh": "亨利·奥萨瓦·坦纳",
+   "year": 1898,
+   "collection": "Philadelphia Museum of Art",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Henry Ossawa Tanner - The Annunciation.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHenry_Ossawa_Tanner_-_The_Annunciation.jpg",
+    "path": "a/ac/Henry_Ossawa_Tanner_-_The_Annunciation.jpg",
+    "original_px": [
+     1024,
+     807
+    ]
+   },
+   "renditions": {
+    "t": "henry-ossawa-tanner--the-annunciation-t.webp",
+    "m": "henry-ossawa-tanner--the-annunciation-m.webp"
+   },
+   "depicts": [
+    "annunciation"
+   ]
+  },
+  {
+   "id": "hieronymus-bosch--christ-carrying-the-cross",
+   "title": "Christ Carrying the Cross",
+   "title_zh": "Christ Carrying the Cross",
+   "artist": "Hieronymus Bosch",
+   "artist_zh": "耶罗尼米斯·博斯",
+   "year": 1510,
+   "collection": "Museum of Fine Arts Ghent (MSK)",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Bosch - Christ Carrying the Cross, ca. 1510 - ca. 1516, Inv. 1902-H.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABosch_-_Christ_Carrying_the_Cross%2C_ca._1510_-_ca._1516%2C_Inv._1902-H.jpg",
+    "path": "3/37/Bosch_-_Christ_Carrying_the_Cross%2C_ca._1510_-_ca._1516%2C_Inv._1902-H.jpg",
+    "original_px": [
+     3370,
+     3138
+    ]
+   },
+   "renditions": {
+    "t": "hieronymus-bosch--christ-carrying-the-cross-t.webp",
+    "m": "hieronymus-bosch--christ-carrying-the-cross-m.webp"
+   },
+   "depicts": [
+    "via-dolorosa"
+   ]
+  },
+  {
+   "id": "hieronymus-bosch--ecce-homo",
+   "title": "Ecce Homo",
+   "title_zh": "Ecce Homo",
+   "artist": "Hieronymus Bosch",
+   "artist_zh": "耶罗尼米斯·博斯",
+   "year": 1490,
+   "collection": "Städel Museum",
+   "license": "PDM-owner",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Ecce Homo (SM 1577).png",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEcce_Homo_(SM_1577).png",
+    "path": "8/81/Ecce_Homo_(SM_1577).png",
+    "original_px": [
+     2322,
+     2713
+    ]
+   },
+   "renditions": {
+    "t": "hieronymus-bosch--ecce-homo-t.webp",
+    "m": "hieronymus-bosch--ecce-homo-m.webp"
+   },
+   "depicts": [
+    "ecce-homo"
+   ]
+  },
+  {
+   "id": "hieronymus-bosch--saint-john-the-evangelist-on-patmos",
+   "title": "Saint John the Evangelist on Patmos",
+   "title_zh": "拔摩岛上的圣约翰",
+   "artist": "Hieronymus Bosch",
+   "artist_zh": "希罗尼穆斯·博斯",
+   "year": 1489,
+   "collection": "Gemäldegalerie, Berlin",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Hieronymus Bosch St. John the Evangelist on Patmos about 1500 Gemäldegalerie Berlin 9346.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHieronymus_Bosch_St._John_the_Evangelist_on_Patmos_about_1500_Gem%C3%A4ldegalerie_Berlin_9346.jpg",
+    "path": "d/d0/Hieronymus_Bosch_St._John_the_Evangelist_on_Patmos_about_1500_Gem%C3%A4ldegalerie_Berlin_9346.jpg",
+    "original_px": [
+     4899,
+     7388
+    ]
+   },
+   "renditions": {
+    "t": "hieronymus-bosch--saint-john-the-evangelist-on-patmos-t.webp",
+    "m": "hieronymus-bosch--saint-john-the-evangelist-on-patmos-m.webp"
+   },
+   "depicts": [
+    "patmos"
+   ]
+  },
+  {
+   "id": "ivan-aivazovsky--descent-of-noah-from-ararat",
+   "title": "Descent of Noah from Ararat",
+   "title_zh": "Descent of Noah from Ararat",
+   "artist": "Ivan Aivazovsky",
+   "artist_zh": "伊万·康斯坦丁诺维奇·艾瓦佐夫斯基",
+   "year": 1887,
+   "collection": "National Gallery of Armenia",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Aivazovsky - Descent of Noah from Ararat.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAivazovsky_-_Descent_of_Noah_from_Ararat.jpg",
+    "path": "d/d5/Aivazovsky_-_Descent_of_Noah_from_Ararat.jpg",
+    "original_px": [
+     1024,
+     603
+    ]
+   },
+   "renditions": {
+    "t": "ivan-aivazovsky--descent-of-noah-from-ararat-t.webp",
+    "m": "ivan-aivazovsky--descent-of-noah-from-ararat-m.webp"
+   },
+   "depicts": [
+    "ararat"
+   ]
+  },
+  {
+   "id": "ivan-aivazovsky--the-passage-of-the-jews-through-the-red-sea",
+   "title": "The Passage of the Jews through the Red Sea",
+   "title_zh": "以色列人过红海",
+   "artist": "Ivan Aivazovsky",
+   "artist_zh": "伊凡·艾瓦佐夫斯基",
+   "year": 1891,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Aivazovsky Passage of the Jews through the Red Sea.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAivazovsky_Passage_of_the_Jews_through_the_Red_Sea.jpg",
+    "path": "9/96/Aivazovsky_Passage_of_the_Jews_through_the_Red_Sea.jpg",
+    "original_px": [
+     1000,
+     556
+    ]
+   },
+   "renditions": {
+    "t": "ivan-aivazovsky--the-passage-of-the-jews-through-the-red-sea-t.webp",
+    "m": "ivan-aivazovsky--the-passage-of-the-jews-through-the-red-sea-m.webp"
+   },
+   "depicts": [
+    "red-sea"
+   ]
+  },
+  {
+   "id": "james-tissot--jesus-walks-on-the-sea",
+   "title": "Jesus Walks on the Sea",
+   "title_zh": "耶稣履海",
+   "artist": "James Tissot",
+   "artist_zh": "詹姆斯·蒂索",
+   "year": 1894,
+   "collection": "Brooklyn Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Brooklyn Museum - Jesus Walks on the Sea (Jésus marche sur la mer) - James Tissot - overall.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_-_Jesus_Walks_on_the_Sea_(J%C3%A9sus_marche_sur_la_mer)_-_James_Tissot_-_overall.jpg",
+    "path": "f/f9/Brooklyn_Museum_-_Jesus_Walks_on_the_Sea_%28J%C3%A9sus_marche_sur_la_mer%29_-_James_Tissot_-_overall.jpg",
+    "original_px": [
+     683,
+     1536
+    ]
+   },
+   "renditions": {
+    "t": "james-tissot--jesus-walks-on-the-sea-t.webp",
+    "m": "james-tissot--jesus-walks-on-the-sea-m.webp"
+   },
+   "depicts": [
+    "walking-water"
+   ]
+  },
+  {
+   "id": "james-tissot--the-lord-s-prayer",
+   "title": "The Lord's Prayer",
+   "title_zh": "主祷文",
+   "artist": "James Tissot",
+   "artist_zh": "詹姆斯·蒂索",
+   "year": 1894,
+   "collection": "Brooklyn Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Brooklyn Museum - The Lord's Prayer (Le Pater Noster) - James Tissot.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_-_The_Lord's_Prayer_(Le_Pater_Noster)_-_James_Tissot.jpg",
+    "path": "d/dc/Brooklyn_Museum_-_The_Lord%27s_Prayer_%28Le_Pater_Noster%29_-_James_Tissot.jpg",
+    "original_px": [
+     1179,
+     1536
+    ]
+   },
+   "renditions": {
+    "t": "james-tissot--the-lord-s-prayer-t.webp",
+    "m": "james-tissot--the-lord-s-prayer-m.webp"
+   },
+   "depicts": [
+    "lords-prayer"
+   ]
+  },
+  {
+   "id": "james-tissot--the-widow-s-mite",
+   "title": "The Widow's Mite",
+   "title_zh": "寡妇的小钱",
+   "artist": "James Tissot",
+   "artist_zh": "詹姆斯·蒂索",
+   "year": 1894,
+   "collection": "Brooklyn Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Brooklyn Museum - The Widow's Mite (Le denier de la veuve) - James Tissot.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_-_The_Widow's_Mite_(Le_denier_de_la_veuve)_-_James_Tissot.jpg",
+    "path": "8/8c/Brooklyn_Museum_-_The_Widow%27s_Mite_%28Le_denier_de_la_veuve%29_-_James_Tissot.jpg",
+    "original_px": [
+     747,
+     483
+    ]
+   },
+   "renditions": {
+    "t": "james-tissot--the-widow-s-mite-t.webp",
+    "m": "james-tissot--the-widow-s-mite-m.webp"
+   },
+   "depicts": [
+    "widows-mite"
+   ]
+  },
+  {
+   "id": "jan-van-eyck--annunciation",
+   "title": "Annunciation",
+   "title_zh": "圣母领报",
+   "artist": "Jan van Eyck",
+   "artist_zh": "揚·范·艾克",
+   "year": 1435,
+   "collection": "Andrew W. Mellon collection",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Annunciation - Jan van Eyck - 1434 - NG Wash DC.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAnnunciation_-_Jan_van_Eyck_-_1434_-_NG_Wash_DC.jpg",
+    "path": "f/fb/Annunciation_-_Jan_van_Eyck_-_1434_-_NG_Wash_DC.jpg",
+    "original_px": [
+     7669,
+     20230
+    ]
+   },
+   "renditions": {
+    "t": "jan-van-eyck--annunciation-t.webp",
+    "m": "jan-van-eyck--annunciation-m.webp"
+   },
+   "depicts": [
+    "annunciation"
+   ]
+  },
+  {
+   "id": "jean-francois-millet--the-angelus",
+   "title": "The Angelus",
+   "title_zh": "晚禱",
+   "artist": "Jean-François Millet",
+   "artist_zh": "讓-弗朗索瓦·米勒",
+   "year": 1858,
+   "collection": "Musée d'Orsay",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:JEAN-FRANÇOIS MILLET - El Ángelus (Museo de Orsay, 1857-1859. Óleo sobre lienzo, 55.5 x 66 cm).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm).jpg",
+    "path": "1/17/JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm).jpg",
+    "original_px": [
+     7050,
+     5862
+    ]
+   },
+   "renditions": {
+    "t": "jean-francois-millet--the-angelus-t.webp",
+    "m": "jean-francois-millet--the-angelus-m.webp"
+   },
+   "depicts": [
+    "evening-prayer"
+   ]
+  },
+  {
+   "id": "jean-francois-millet--the-gleaners",
+   "title": "The Gleaners",
+   "title_zh": "拾穗",
+   "artist": "Jean-François Millet",
+   "artist_zh": "讓-弗朗索瓦·米勒",
+   "year": 1857,
+   "collection": "Musée d'Orsay",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Jean-François Millet - Gleaners - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg",
+    "path": "8/87/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg",
+    "original_px": [
+     5357,
+     4009
+    ]
+   },
+   "renditions": {
+    "t": "jean-francois-millet--the-gleaners-t.webp",
+    "m": "jean-francois-millet--the-gleaners-m.webp"
+   },
+   "depicts": [
+    "ruth-gleaning"
+   ]
+  },
+  {
+   "id": "jean-francois-millet--the-sower",
+   "title": "The Sower",
+   "title_zh": "The Sower",
+   "artist": "Jean-François Millet",
+   "artist_zh": "讓-弗朗索瓦·米勒",
+   "year": 1850,
+   "collection": "Museum of Fine Arts Boston",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Jean-François Millet - The Sower - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg",
+    "path": "a/a6/Jean-Fran%C3%A7ois_Millet_-_The_Sower_-_Google_Art_Project.jpg",
+    "original_px": [
+     3990,
+     4913
+    ]
+   },
+   "renditions": {
+    "t": "jean-francois-millet--the-sower-t.webp",
+    "m": "jean-francois-millet--the-sower-m.webp"
+   },
+   "depicts": [
+    "sower"
+   ]
+  },
+  {
+   "id": "johannes-vermeer--christ-in-the-house-of-martha-and-mary",
+   "title": "Christ in the House of Martha and Mary",
+   "title_zh": "马大和马利亚家中的基督",
+   "artist": "Johannes Vermeer",
+   "artist_zh": "约翰内斯·维米尔",
+   "year": 1655,
+   "collection": "National Galleries of Scotland",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Johannes (Jan) Vermeer - Christ in the House of Martha and Mary - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJohannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg",
+    "path": "4/4f/Johannes_%28Jan%29_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg",
+    "original_px": [
+     3459,
+     4001
+    ]
+   },
+   "renditions": {
+    "t": "johannes-vermeer--christ-in-the-house-of-martha-and-mary-t.webp",
+    "m": "johannes-vermeer--christ-in-the-house-of-martha-and-mary-m.webp"
+   },
+   "depicts": [
+    "martha-mary"
+   ]
+  },
+  {
+   "id": "leon-bonnat--job",
+   "title": "Job",
+   "title_zh": "约伯",
+   "artist": "Léon Bonnat",
+   "artist_zh": "莱昂·博纳",
+   "year": 1880,
+   "collection": "Musée Bonnat",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Bonnat01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABonnat01.jpg",
+    "path": "c/c1/Bonnat01.jpg",
+    "original_px": [
+     1400,
+     1092
+    ]
+   },
+   "renditions": {
+    "t": "leon-bonnat--job-t.webp",
+    "m": "leon-bonnat--job-m.webp"
+   },
+   "depicts": [
+    "job"
+   ]
+  },
+  {
+   "id": "leonardo-da-vinci--saint-john-the-baptist",
+   "title": "Saint John the Baptist",
+   "title_zh": "施洗者圣约翰",
+   "artist": "Leonardo da Vinci",
+   "artist_zh": "列奥纳多·达·芬奇",
+   "year": 1514,
+   "collection": "Department of Paintings of the Louvre",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Leonardo da Vinci - Saint John the Baptist C2RMF retouched.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALeonardo_da_Vinci_-_Saint_John_the_Baptist_C2RMF_retouched.jpg",
+    "path": "b/b8/Leonardo_da_Vinci_-_Saint_John_the_Baptist_C2RMF_retouched.jpg",
+    "original_px": [
+     10446,
+     13522
+    ]
+   },
+   "renditions": {
+    "t": "leonardo-da-vinci--saint-john-the-baptist-t.webp",
+    "m": "leonardo-da-vinci--saint-john-the-baptist-m.webp"
+   },
+   "depicts": [
+    "john-witness"
+   ]
+  },
+  {
+   "id": "leonardo-da-vinci--the-baptism-of-christ",
+   "title": "The Baptism of Christ",
+   "title_zh": "基督受洗",
+   "artist": "Leonardo da Vinci",
+   "artist_zh": "列奥纳多·达·芬奇",
+   "year": 1470,
+   "collection": "Uffizi Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Verrocchio and Leonardo, Baptism of Christ, c1470-75, Uffizi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVerrocchio_and_Leonardo%2C_Baptism_of_Christ%2C_c1470-75%2C_Uffizi.jpg",
+    "path": "c/cc/Verrocchio_and_Leonardo%2C_Baptism_of_Christ%2C_c1470-75%2C_Uffizi.jpg",
+    "original_px": [
+     3760,
+     4520
+    ]
+   },
+   "renditions": {
+    "t": "leonardo-da-vinci--the-baptism-of-christ-t.webp",
+    "m": "leonardo-da-vinci--the-baptism-of-christ-m.webp"
+   },
+   "depicts": [
+    "baptism"
+   ]
+  },
+  {
+   "id": "leonardo-da-vinci--the-last-supper",
+   "title": "The Last Supper",
+   "title_zh": "最後的晚餐",
+   "artist": "Leonardo da Vinci",
+   "artist_zh": "列奥纳多·达·芬奇",
+   "year": 1490,
+   "collection": "Santa Maria delle Grazie",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Leonardo da Vinci (1452-1519) - The Last Supper (1495-1498).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALeonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+    "path": "0/08/Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+    "original_px": [
+     5076,
+     2645
+    ]
+   },
+   "renditions": {
+    "t": "leonardo-da-vinci--the-last-supper-t.webp",
+    "m": "leonardo-da-vinci--the-last-supper-m.webp"
+   },
+   "depicts": [
+    "last-supper"
+   ]
+  },
+  {
+   "id": "lucas-cranach-the-elder--christ-blessing-the-children",
+   "title": "Christ Blessing the Children",
+   "title_zh": "基督为小孩祝福",
+   "artist": "Lucas Cranach the Elder",
+   "artist_zh": "老卢卡斯·克拉纳赫",
+   "year": 1538,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Lucas Cranach d. Ä. - Christus segnet die Kinder (1538).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALucas_Cranach_d._%C3%84._-_Christus_segnet_die_Kinder_(1538).jpg",
+    "path": "d/d0/Lucas_Cranach_d._%C3%84._-_Christus_segnet_die_Kinder_%281538%29.jpg",
+    "original_px": [
+     3545,
+     1738
+    ]
+   },
+   "renditions": {
+    "t": "lucas-cranach-the-elder--christ-blessing-the-children-t.webp",
+    "m": "lucas-cranach-the-elder--christ-blessing-the-children-m.webp"
+   },
+   "depicts": [
+    "children"
+   ]
+  },
+  {
+   "id": "masaccio--expulsion-from-the-garden-of-eden",
+   "title": "Expulsion from the Garden of Eden",
+   "title_zh": "逐出伊甸园",
+   "artist": "Masaccio",
+   "artist_zh": "马萨乔",
+   "year": 1424,
+   "collection": "Santa Maria del Carmine",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:03 2015 Basilica di Santa Maria del Carmine (Firenze)-Cappella Brancacci-Adamo Eva Cacciata Paradiso terrestre-Masaccio- Photo Paolo Villa FOTO9202bis.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File%3A03_2015_Basilica_di_Santa_Maria_del_Carmine_(Firenze)-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG",
+    "path": "c/cb/03_2015_Basilica_di_Santa_Maria_del_Carmine_(Firenze)-Cappella_Brancacci-Adamo_Eva_Cacciata_Paradiso_terrestre-Masaccio-_Photo_Paolo_Villa_FOTO9202bis.JPG",
+    "original_px": [
+     2764,
+     4670
+    ]
+   },
+   "renditions": {
+    "t": "masaccio--expulsion-from-the-garden-of-eden-t.webp",
+    "m": "masaccio--expulsion-from-the-garden-of-eden-m.webp"
+   },
+   "depicts": [
+    "fall"
+   ]
+  },
+  {
+   "id": "michelangelo--the-creation-of-adam",
+   "title": "The Creation of Adam",
+   "title_zh": "創造亞當",
+   "artist": "Michelangelo",
+   "artist_zh": "米开朗琪罗",
+   "year": 1511,
+   "collection": "Vatican Museums",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:The Creation of Adam perspective fix.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThe_Creation_of_Adam_perspective_fix.jpg",
+    "path": "2/29/The_Creation_of_Adam_perspective_fix.jpg",
+    "original_px": [
+     3572,
+     1663
+    ]
+   },
+   "renditions": {
+    "t": "michelangelo--the-creation-of-adam-t.webp",
+    "m": "michelangelo--the-creation-of-adam-m.webp"
+   },
+   "depicts": [
+    "adam"
+   ]
+  },
+  {
+   "id": "michelangelo--the-entombment",
+   "title": "The Entombment",
+   "title_zh": "埋葬",
+   "artist": "Michelangelo",
+   "artist_zh": "米开朗琪罗",
+   "year": 1510,
+   "collection": "National Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Entombment Michelangelo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEntombment_Michelangelo.jpg",
+    "path": "e/e3/Entombment_Michelangelo.jpg",
+    "original_px": [
+     3884,
+     4226
+    ]
+   },
+   "renditions": {
+    "t": "michelangelo--the-entombment-t.webp",
+    "m": "michelangelo--the-entombment-m.webp"
+   },
+   "depicts": [
+    "descent"
+   ]
+  },
+  {
+   "id": "nicolas-poussin--summer-ruth-and-boaz",
+   "title": "Summer (Ruth and Boaz)",
+   "title_zh": "夏（路得与波阿斯）",
+   "artist": "Nicolas Poussin",
+   "artist_zh": "尼古拉·普桑",
+   "year": 1664,
+   "collection": "Louvre",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Nicolas Poussin - Summer (Ruth and Boaz) - WGA18342.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANicolas_Poussin_-_Summer_(Ruth_and_Boaz)_-_WGA18342.jpg",
+    "path": "d/d5/Nicolas_Poussin_-_Summer_%28Ruth_and_Boaz%29_-_WGA18342.jpg",
+    "original_px": [
+     1079,
+     777
+    ]
+   },
+   "renditions": {
+    "t": "nicolas-poussin--summer-ruth-and-boaz-t.webp",
+    "m": "nicolas-poussin--summer-ruth-and-boaz-m.webp"
+   },
+   "depicts": [
+    "ruth-gleaning"
+   ]
+  },
+  {
+   "id": "nicolas-poussin--the-adoration-of-the-golden-calf",
+   "title": "The Adoration of the Golden Calf",
+   "title_zh": "The Adoration of the Golden Calf",
+   "artist": "Nicolas Poussin",
+   "artist_zh": "尼古拉·普桑",
+   "year": 1634,
+   "collection": "National Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Nicolas poussin, adorazione del vitello d'oro, 1633-34FXD.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANicolas_poussin%2C_adorazione_del_vitello_d'oro%2C_1633-34FXD.jpg",
+    "path": "6/6a/Nicolas_poussin%2C_adorazione_del_vitello_d'oro%2C_1633-34FXD.jpg",
+    "original_px": [
+     3124,
+     2235
+    ]
+   },
+   "renditions": {
+    "t": "nicolas-poussin--the-adoration-of-the-golden-calf-t.webp",
+    "m": "nicolas-poussin--the-adoration-of-the-golden-calf-m.webp"
+   },
+   "depicts": [
+    "golden-calf"
+   ]
+  },
+  {
+   "id": "odilon-redon--christ-and-the-samaritan-woman-the-white-flower-bouquet",
+   "title": "Christ and the Samaritan Woman (The White Flower Bouquet)",
+   "title_zh": "Christ and the Samaritan Woman (The White Flower Bouquet)",
+   "artist": "Odilon Redon",
+   "artist_zh": "奥迪隆·雷东",
+   "year": 1895,
+   "collection": "Städel Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:1895 Redon Christus und Samariterin anagoria.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File%3A1895_Redon_Christus_und_Samariterin_anagoria.JPG",
+    "path": "e/e7/1895_Redon_Christus_und_Samariterin_anagoria.JPG",
+    "original_px": [
+     2940,
+     3729
+    ]
+   },
+   "renditions": {
+    "t": "odilon-redon--christ-and-the-samaritan-woman-the-white-flower-bouquet-t.webp",
+    "m": "odilon-redon--christ-and-the-samaritan-woman-the-white-flower-bouquet-m.webp"
+   },
+   "depicts": [
+    "samaritan-woman"
+   ]
+  },
+  {
+   "id": "paolo-veronese--the-wedding-at-cana",
+   "title": "The Wedding at Cana",
+   "title_zh": "迦拿的婚宴",
+   "artist": "Paolo Veronese",
+   "artist_zh": "保罗·委罗内塞",
+   "year": 1563,
+   "collection": "Louvre",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Veronese, The Marriage at Cana (1563).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVeronese%2C_The_Marriage_at_Cana_(1563).jpg",
+    "path": "1/14/Veronese%2C_The_Marriage_at_Cana_%281563%29.jpg",
+    "original_px": [
+     3867,
+     2603
+    ]
+   },
+   "renditions": {
+    "t": "paolo-veronese--the-wedding-at-cana-t.webp",
+    "m": "paolo-veronese--the-wedding-at-cana-m.webp"
+   },
+   "depicts": [
+    "cana"
+   ]
+  },
+  {
+   "id": "paul-gauguin--the-yellow-christ",
+   "title": "The Yellow Christ",
+   "title_zh": "黄色的基督",
+   "artist": "Paul Gauguin",
+   "artist_zh": "保羅·高更",
+   "year": 1889,
+   "collection": "Buffalo AKG Art Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Paul Gauguin - The Yellow Christ (Le Christ jaune) 1889.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APaul_Gauguin_-_The_Yellow_Christ_(Le_Christ_jaune)_1889.jpg",
+    "path": "5/54/Paul_Gauguin_-_The_Yellow_Christ_(Le_Christ_jaune)_1889.jpg",
+    "original_px": [
+     3152,
+     3965
+    ]
+   },
+   "renditions": {
+    "t": "paul-gauguin--the-yellow-christ-t.webp",
+    "m": "paul-gauguin--the-yellow-christ-m.webp"
+   },
+   "depicts": [
+    "crucifixion"
+   ]
+  },
+  {
+   "id": "paul-gauguin--vision-after-the-sermon",
+   "title": "Vision After the Sermon",
+   "title_zh": "佈道後的視覺",
+   "artist": "Paul Gauguin",
+   "artist_zh": "保羅·高更",
+   "year": 1888,
+   "collection": "National Galleries Scotland",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:La vision après le sermon (Paul Gauguin).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALa_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg",
+    "path": "5/56/La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg",
+    "original_px": [
+     5000,
+     3918
+    ]
+   },
+   "renditions": {
+    "t": "paul-gauguin--vision-after-the-sermon-t.webp",
+    "m": "paul-gauguin--vision-after-the-sermon-m.webp"
+   },
+   "depicts": [
+    "jacob-wrestling"
+   ]
+  },
+  {
+   "id": "peter-paul-rubens--samson-and-delilah",
+   "title": "Samson and Delilah",
+   "title_zh": "参孙和大利拉",
+   "artist": "Peter Paul Rubens",
+   "artist_zh": "彼得·保羅·魯本斯",
+   "year": 1609,
+   "collection": "National Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Samson and Delilah by Rubens.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASamson_and_Delilah_by_Rubens.jpg",
+    "path": "8/80/Samson_and_Delilah_by_Rubens.jpg",
+    "original_px": [
+     6000,
+     5431
+    ]
+   },
+   "renditions": {
+    "t": "peter-paul-rubens--samson-and-delilah-t.webp",
+    "m": "peter-paul-rubens--samson-and-delilah-m.webp"
+   },
+   "depicts": [
+    "samson"
+   ]
+  },
+  {
+   "id": "peter-paul-rubens--the-descent-from-the-cross",
+   "title": "The Descent from the Cross",
+   "title_zh": "下十字架",
+   "artist": "Peter Paul Rubens",
+   "artist_zh": "彼得·保羅·魯本斯",
+   "year": 1611,
+   "collection": "Onze-Lieve-Vrouwekathedraal",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Peter Paul Rubens - Descent from the Cross - WGA20212.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APeter_Paul_Rubens_-_Descent_from_the_Cross_-_WGA20212.jpg",
+    "path": "a/a1/Peter_Paul_Rubens_-_Descent_from_the_Cross_-_WGA20212.jpg",
+    "original_px": [
+     7484,
+     4382
+    ]
+   },
+   "renditions": {
+    "t": "peter-paul-rubens--the-descent-from-the-cross-t.webp",
+    "m": "peter-paul-rubens--the-descent-from-the-cross-m.webp"
+   },
+   "depicts": [
+    "descent"
+   ]
+  },
+  {
+   "id": "peter-paul-rubens--the-garden-of-eden-with-the-fall-of-man",
+   "title": "The Garden of Eden with the Fall of Man",
+   "title_zh": "伊甸園與亞當的墮落",
+   "artist": "Peter Paul Rubens",
+   "artist_zh": "彼得·保羅·魯本斯",
+   "year": 1615,
+   "collection": "Mauritshuis",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Jan Brueghel de Oude en Peter Paul Rubens - Het aards paradijs met de zondeval van Adam en Eva.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AJan_Brueghel_de_Oude_en_Peter_Paul_Rubens_-_Het_aards_paradijs_met_de_zondeval_van_Adam_en_Eva.jpg",
+    "path": "6/6d/Jan_Brueghel_de_Oude_en_Peter_Paul_Rubens_-_Het_aards_paradijs_met_de_zondeval_van_Adam_en_Eva.jpg",
+    "original_px": [
+     6000,
+     3875
+    ]
+   },
+   "renditions": {
+    "t": "peter-paul-rubens--the-garden-of-eden-with-the-fall-of-man-t.webp",
+    "m": "peter-paul-rubens--the-garden-of-eden-with-the-fall-of-man-m.webp"
+   },
+   "depicts": [
+    "fall"
+   ]
+  },
+  {
+   "id": "pieter-bruegel-the-elder--the-tower-of-babel",
+   "title": "The Tower of Babel",
+   "title_zh": "巴别塔",
+   "artist": "Pieter Bruegel the Elder",
+   "artist_zh": "老彼得·勃鲁盖尔",
+   "year": 1563,
+   "collection": "Kunsthistorisches Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3APieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project_-_edited.jpg",
+    "path": "f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg",
+    "original_px": [
+     30000,
+     21952
+    ]
+   },
+   "renditions": {
+    "t": "pieter-bruegel-the-elder--the-tower-of-babel-t.webp",
+    "m": "pieter-bruegel-the-elder--the-tower-of-babel-m.webp"
+   },
+   "depicts": [
+    "babel"
+   ]
+  },
+  {
+   "id": "raphael--transfiguration",
+   "title": "Transfiguration",
+   "title_zh": "基督變容",
+   "artist": "Raphael",
+   "artist_zh": "拉斐尔·圣齐奥",
+   "year": 1518,
+   "collection": "Pinacoteca Vaticana",
+   "license": "CC BY-SA 4.0",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Transfigurazione (Raffaello) September 2015-1a.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ATransfigurazione_(Raffaello)_September_2015-1a.jpg",
+    "path": "b/b5/Transfigurazione_(Raffaello)_September_2015-1a.jpg",
+    "original_px": [
+     3269,
+     4763
+    ]
+   },
+   "renditions": {
+    "t": "raphael--transfiguration-t.webp",
+    "m": "raphael--transfiguration-m.webp"
+   },
+   "depicts": [
+    "transfiguration"
+   ]
+  },
+  {
+   "id": "rembrandt--belshazzar-s-feast",
+   "title": "Belshazzar's Feast",
+   "title_zh": "伯沙薩王的盛宴",
+   "artist": "Rembrandt",
+   "artist_zh": "伦勃朗",
+   "year": 1636,
+   "collection": "National Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Rembrandt-Belsazar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARembrandt-Belsazar.jpg",
+    "path": "0/0e/Rembrandt-Belsazar.jpg",
+    "original_px": [
+     5308,
+     4226
+    ]
+   },
+   "renditions": {
+    "t": "rembrandt--belshazzar-s-feast-t.webp",
+    "m": "rembrandt--belshazzar-s-feast-m.webp"
+   },
+   "depicts": [
+    "belshazzar"
+   ]
+  },
+  {
+   "id": "rembrandt--jeremiah-lamenting-the-destruction-of-jerusalem",
+   "title": "Jeremiah Lamenting the Destruction of Jerusalem",
+   "title_zh": "耶利米哀悼耶路撒冷的毁灭",
+   "artist": "Rembrandt",
+   "artist_zh": "伦勃朗",
+   "year": 1630,
+   "collection": "Rijksmuseum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Rembrandt Harmensz. van Rijn - Jeremia treurend over de verwoesting van Jeruzalem - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+    "path": "2/23/Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+    "original_px": [
+     3857,
+     4902
+    ]
+   },
+   "renditions": {
+    "t": "rembrandt--jeremiah-lamenting-the-destruction-of-jerusalem-t.webp",
+    "m": "rembrandt--jeremiah-lamenting-the-destruction-of-jerusalem-m.webp"
+   },
+   "depicts": [
+    "jeremiah"
+   ]
+  },
+  {
+   "id": "rembrandt--moses-smashing-the-tablets-of-the-law",
+   "title": "Moses Smashing the Tablets of the Law",
+   "title_zh": "Moses Smashing the Tablets of the Law",
+   "artist": "Rembrandt",
+   "artist_zh": "伦勃朗",
+   "year": 1659,
+   "collection": "Gemäldegalerie Berlin",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Rembrandt - Moses with the Ten Commandments - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+    "path": "3/3d/Rembrandt_-_Moses_with_the_Ten_Commandments_-_Google_Art_Project.jpg",
+    "original_px": [
+     4000,
+     4990
+    ]
+   },
+   "renditions": {
+    "t": "rembrandt--moses-smashing-the-tablets-of-the-law-t.webp",
+    "m": "rembrandt--moses-smashing-the-tablets-of-the-law-m.webp"
+   },
+   "depicts": [
+    "golden-calf"
+   ]
+  },
+  {
+   "id": "rembrandt--the-apostle-paul-in-prison",
+   "title": "The Apostle Paul in Prison",
+   "title_zh": "狱中的使徒保罗",
+   "artist": "Rembrandt",
+   "artist_zh": "伦勃朗",
+   "year": 1627,
+   "collection": "Staatsgalerie Stuttgart",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Rembrandt St. Paul in Prison.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARembrandt_St._Paul_in_Prison.jpg",
+    "path": "a/ae/Rembrandt_St._Paul_in_Prison.jpg",
+    "original_px": [
+     2357,
+     2867
+    ]
+   },
+   "renditions": {
+    "t": "rembrandt--the-apostle-paul-in-prison-t.webp",
+    "m": "rembrandt--the-apostle-paul-in-prison-m.webp"
+   },
+   "depicts": [
+    "paul-prison"
+   ]
+  },
+  {
+   "id": "rembrandt--the-denial-of-saint-peter",
+   "title": "The Denial of Saint Peter",
+   "title_zh": "彼得不认主",
+   "artist": "Rembrandt",
+   "artist_zh": "伦勃朗",
+   "year": 1660,
+   "collection": "Rijksmuseum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:De verloochening van Petrus Rijksmuseum SK-A-3137.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADe_verloochening_van_Petrus_Rijksmuseum_SK-A-3137.jpeg",
+    "path": "e/ec/De_verloochening_van_Petrus_Rijksmuseum_SK-A-3137.jpeg",
+    "original_px": [
+     5052,
+     4622
+    ]
+   },
+   "renditions": {
+    "t": "rembrandt--the-denial-of-saint-peter-t.webp",
+    "m": "rembrandt--the-denial-of-saint-peter-m.webp"
+   },
+   "depicts": [
+    "peter-denies"
+   ]
+  },
+  {
+   "id": "rembrandt--the-return-of-the-prodigal-son",
+   "title": "The Return of the Prodigal Son",
+   "title_zh": "浪子回頭",
+   "artist": "Rembrandt",
+   "artist_zh": "伦勃朗",
+   "year": 1668,
+   "collection": "Hermitage Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+    "path": "9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg",
+    "original_px": [
+     22991,
+     30000
+    ]
+   },
+   "renditions": {
+    "t": "rembrandt--the-return-of-the-prodigal-son-t.webp",
+    "m": "rembrandt--the-return-of-the-prodigal-son-m.webp"
+   },
+   "depicts": [
+    "prodigal"
+   ]
+  },
+  {
+   "id": "rembrandt--the-sacrifice-of-isaac",
+   "title": "The Sacrifice of Isaac",
+   "title_zh": "献以撒",
+   "artist": "Rembrandt",
+   "artist_zh": "伦勃朗",
+   "year": 1635,
+   "collection": "Hermitage Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Rembrandt - Sacrifice of Isaac - WGA19096.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARembrandt_-_Sacrifice_of_Isaac_-_WGA19096.jpg",
+    "path": "2/2b/Rembrandt_-_Sacrifice_of_Isaac_-_WGA19096.jpg",
+    "original_px": [
+     850,
+     1255
+    ]
+   },
+   "renditions": {
+    "t": "rembrandt--the-sacrifice-of-isaac-t.webp",
+    "m": "rembrandt--the-sacrifice-of-isaac-m.webp"
+   },
+   "depicts": [
+    "isaac"
+   ]
+  },
+  {
+   "id": "rembrandt--the-storm-on-the-sea-of-galilee",
+   "title": "The Storm on the Sea of Galilee",
+   "title_zh": "加利利海上的風暴",
+   "artist": "Rembrandt",
+   "artist_zh": "伦勃朗",
+   "year": 1633,
+   "collection": null,
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+    "path": "f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg",
+    "original_px": [
+     3002,
+     3731
+    ]
+   },
+   "renditions": {
+    "t": "rembrandt--the-storm-on-the-sea-of-galilee-t.webp",
+    "m": "rembrandt--the-storm-on-the-sea-of-galilee-m.webp"
+   },
+   "depicts": [
+    "storm"
+   ]
+  },
+  {
+   "id": "sandro-botticelli--adoration-of-the-magi",
+   "title": "Adoration of the Magi",
+   "title_zh": "三博士来朝",
+   "artist": "Sandro Botticelli",
+   "artist_zh": "桑德罗·波提切利",
+   "year": 1475,
+   "collection": "Uffizi Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Zanobi-Altar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AZanobi-Altar.jpg",
+    "path": "5/5a/Zanobi-Altar.jpg",
+    "original_px": [
+     8585,
+     7013
+    ]
+   },
+   "renditions": {
+    "t": "sandro-botticelli--adoration-of-the-magi-t.webp",
+    "m": "sandro-botticelli--adoration-of-the-magi-m.webp"
+   },
+   "depicts": [
+    "magi"
+   ]
+  },
+  {
+   "id": "sandro-botticelli--cestello-annunciation",
+   "title": "Cestello Annunciation",
+   "title_zh": "聖母領報",
+   "artist": "Sandro Botticelli",
+   "artist_zh": "桑德罗·波提切利",
+   "year": 1489,
+   "collection": "Uffizi Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Sandro Botticelli - Annunciazione di Cestello.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASandro_Botticelli_-_Annunciazione_di_Cestello.jpg",
+    "path": "8/8f/Sandro_Botticelli_-_Annunciazione_di_Cestello.jpg",
+    "original_px": [
+     1736,
+     1643
+    ]
+   },
+   "renditions": {
+    "t": "sandro-botticelli--cestello-annunciation-t.webp",
+    "m": "sandro-botticelli--cestello-annunciation-m.webp"
+   },
+   "depicts": [
+    "annunciation"
+   ]
+  },
+  {
+   "id": "sandro-botticelli--madonna-of-the-magnificat",
+   "title": "Madonna of the Magnificat",
+   "title_zh": "讚美主的聖母",
+   "artist": "Sandro Botticelli",
+   "artist_zh": "桑德罗·波提切利",
+   "year": 1483,
+   "collection": "Uffizi Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Sandro Botticelli - Madonna del Magnificat C.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASandro_Botticelli_-_Madonna_del_Magnificat_C.jpg",
+    "path": "a/a9/Sandro_Botticelli_-_Madonna_del_Magnificat_C.jpg",
+    "original_px": [
+     1710,
+     1710
+    ]
+   },
+   "renditions": {
+    "t": "sandro-botticelli--madonna-of-the-magnificat-t.webp",
+    "m": "sandro-botticelli--madonna-of-the-magnificat-m.webp"
+   },
+   "depicts": [
+    "magnificat"
+   ]
+  },
+  {
+   "id": "sandro-botticelli--temptations-of-christ",
+   "title": "Temptations of Christ",
+   "title_zh": "基督在旷野受试探和洁净癞病人",
+   "artist": "Sandro Botticelli",
+   "artist_zh": "桑德罗·波提切利",
+   "year": 1480,
+   "collection": "Sistine Chapel",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:05 Tentaciones de Cristo (Botticelli).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A05_Tentaciones_de_Cristo_(Botticelli).jpg",
+    "path": "0/0d/05_Tentaciones_de_Cristo_(Botticelli).jpg",
+    "original_px": [
+     2977,
+     1853
+    ]
+   },
+   "renditions": {
+    "t": "sandro-botticelli--temptations-of-christ-t.webp",
+    "m": "sandro-botticelli--temptations-of-christ-m.webp"
+   },
+   "depicts": [
+    "temptation"
+   ]
+  },
+  {
+   "id": "sandro-botticelli--the-mystical-nativity",
+   "title": "The Mystical Nativity",
+   "title_zh": "神秘的基督降生图",
+   "artist": "Sandro Botticelli",
+   "artist_zh": "桑德罗·波提切利",
+   "year": 1500,
+   "collection": "National Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Mystic Nativity, Sandro Botticelli.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMystic_Nativity%2C_Sandro_Botticelli.jpg",
+    "path": "f/f8/Mystic_Nativity%2C_Sandro_Botticelli.jpg",
+    "original_px": [
+     2780,
+     4026
+    ]
+   },
+   "renditions": {
+    "t": "sandro-botticelli--the-mystical-nativity-t.webp",
+    "m": "sandro-botticelli--the-mystical-nativity-m.webp"
+   },
+   "depicts": [
+    "nativity"
+   ]
+  },
+  {
+   "id": "sandro-botticelli--the-trials-of-moses",
+   "title": "The Trials of Moses",
+   "title_zh": "梅瑟的生平",
+   "artist": "Sandro Botticelli",
+   "artist_zh": "桑德罗·波提切利",
+   "year": 1481,
+   "collection": "Sistine Chapel",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Eventos de la vida de Moisés (Sandro Botticelli).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AEventos_de_la_vida_de_Mois%C3%A9s_(Sandro_Botticelli).jpg",
+    "path": "7/77/Eventos_de_la_vida_de_Mois%C3%A9s_(Sandro_Botticelli).jpg",
+    "original_px": [
+     3060,
+     1916
+    ]
+   },
+   "renditions": {
+    "t": "sandro-botticelli--the-trials-of-moses-t.webp",
+    "m": "sandro-botticelli--the-trials-of-moses-m.webp"
+   },
+   "depicts": [
+    "moses-call"
+   ]
+  },
+  {
+   "id": "thomas-cole--expulsion-from-the-garden-of-eden",
+   "title": "Expulsion from the Garden of Eden",
+   "title_zh": "Expulsion from the Garden of Eden",
+   "artist": "Thomas Cole",
+   "artist_zh": "托馬斯·科爾",
+   "year": 1828,
+   "collection": "Museum of Fine Arts Boston",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Cole Thomas Expulsion from the Garden of Eden 1828.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACole_Thomas_Expulsion_from_the_Garden_of_Eden_1828.jpg",
+    "path": "3/35/Cole_Thomas_Expulsion_from_the_Garden_of_Eden_1828.jpg",
+    "original_px": [
+     6000,
+     4336
+    ]
+   },
+   "renditions": {
+    "t": "thomas-cole--expulsion-from-the-garden-of-eden-t.webp",
+    "m": "thomas-cole--expulsion-from-the-garden-of-eden-m.webp"
+   },
+   "depicts": [
+    "fall"
+   ]
+  },
+  {
+   "id": "vincent-van-gogh--the-good-samaritan-after-delacroix",
+   "title": "The Good Samaritan (after Delacroix)",
+   "title_zh": "好撒玛利亚人（临德拉克洛瓦）",
+   "artist": "Vincent van Gogh",
+   "artist_zh": "文森特·梵高",
+   "year": 1890,
+   "collection": "Kröller-Müller Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Vincent van Gogh - The Good Samaritan, 1890 - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg",
+    "path": "b/b1/Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg",
+    "original_px": [
+     4000,
+     4881
+    ]
+   },
+   "renditions": {
+    "t": "vincent-van-gogh--the-good-samaritan-after-delacroix-t.webp",
+    "m": "vincent-van-gogh--the-good-samaritan-after-delacroix-m.webp"
+   },
+   "depicts": [
+    "good-samaritan"
+   ]
+  },
+  {
+   "id": "washington-allston--elijah-in-the-desert",
+   "title": "Elijah in the Desert",
+   "title_zh": "旷野中的以利亚",
+   "artist": "Washington Allston",
+   "artist_zh": "华盛顿·奥尔斯顿",
+   "year": 1818,
+   "collection": "Museum of Fine Arts, Boston",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Washington Allston - Elijah in the Desert - Google Art Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AWashington_Allston_-_Elijah_in_the_Desert_-_Google_Art_Project.jpg",
+    "path": "3/39/Washington_Allston_-_Elijah_in_the_Desert_-_Google_Art_Project.jpg",
+    "original_px": [
+     4945,
+     3319
+    ]
+   },
+   "renditions": {
+    "t": "washington-allston--elijah-in-the-desert-t.webp",
+    "m": "washington-allston--elijah-in-the-desert-m.webp"
+   },
+   "depicts": [
+    "elijah"
+   ]
+  },
+  {
+   "id": "william-blake--elohim-creating-adam",
+   "title": "Elohim creating Adam",
+   "title_zh": "Elohim creating Adam",
+   "artist": "William Blake",
+   "artist_zh": "威廉·布莱克",
+   "year": 1795,
+   "collection": "Tate",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:William Blake 008.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3AWilliam_Blake_008.jpg",
+    "path": "0/01/William_Blake_008.jpg",
+    "original_px": [
+     2024,
+     1641
+    ]
+   },
+   "renditions": {
+    "t": "william-blake--elohim-creating-adam-t.webp",
+    "m": "william-blake--elohim-creating-adam-m.webp"
+   },
+   "depicts": [
+    "adam"
+   ]
+  },
+  {
+   "id": "william-blake--jacob-s-ladder",
+   "title": "Jacob's Ladder",
+   "title_zh": "Jacob's Ladder",
+   "artist": "William Blake",
+   "artist_zh": "威廉·布莱克",
+   "year": 1805,
+   "collection": "British Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Blake jacobsladder.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABlake_jacobsladder.jpg",
+    "path": "e/ea/Blake_jacobsladder.jpg",
+    "original_px": [
+     3564,
+     4536
+    ]
+   },
+   "renditions": {
+    "t": "william-blake--jacob-s-ladder-t.webp",
+    "m": "william-blake--jacob-s-ladder-m.webp"
+   },
+   "depicts": [
+    "jacob-ladder"
+   ]
+  },
+  {
+   "id": "william-blake--naomi-entreating-ruth-and-orpah",
+   "title": "Naomi Entreating Ruth and Orpah",
+   "title_zh": "拿俄米劝路得与俄珥巴回去",
+   "artist": "William Blake",
+   "artist_zh": "威廉·布莱克",
+   "year": 1795,
+   "collection": "Victoria and Albert Museum",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:1795-William-Blake-Naomi-entreating-Ruth-Orpah.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3A1795-William-Blake-Naomi-entreating-Ruth-Orpah.jpg",
+    "path": "d/d2/1795-William-Blake-Naomi-entreating-Ruth-Orpah.jpg",
+    "original_px": [
+     1024,
+     754
+    ]
+   },
+   "renditions": {
+    "t": "william-blake--naomi-entreating-ruth-and-orpah-t.webp",
+    "m": "william-blake--naomi-entreating-ruth-and-orpah-m.webp"
+   },
+   "depicts": [
+    "ruth-loyalty"
+   ]
+  },
+  {
+   "id": "william-blake--the-body-of-abel-found-by-adam-and-eve",
+   "title": "The Body of Abel Found by Adam and Eve",
+   "title_zh": "The Body of Abel Found by Adam and Eve",
+   "artist": "William Blake",
+   "artist_zh": "威廉·布莱克",
+   "year": 1826,
+   "collection": "National Gallery",
+   "license": "Public domain",
+   "source": {
+    "repository": "Wikimedia Commons",
+    "file": "File:Blake-Abel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABlake-Abel.jpg",
+    "path": "a/a8/Blake-Abel.jpg",
+    "original_px": [
+     2100,
+     1630
+    ]
+   },
+   "renditions": {
+    "t": "william-blake--the-body-of-abel-found-by-adam-and-eve-t.webp",
+    "m": "william-blake--the-body-of-abel-found-by-adam-and-eve-m.webp"
+   },
+   "depicts": [
+    "cain-abel"
+   ]
+  }
+ ]
+}
